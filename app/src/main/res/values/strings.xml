@@ -1,0 +1,19 @@
+<resources>
+
+<string name="app_name">Student Profile App</string>
+<string name="student_form">Student Information Form</string>
+<string name="student_name">Student Name</string>
+<string name="student_id">Student ID</string>
+<string name="department">Department</string>
+<string name="gender">Gender</string>
+<string name="male">Male</string>
+<string name="female">Female</string>
+<string name="profile_image">Student Profile Image</string>
+<string name="select_image">Select Profile Image</string>
+<string name="capture_image">Capture Image</string>
+<string name="submit">Submit</string>
+<string name="student_qr">Student Information QR Code</string>
+<string name="qr_code">Student QR Code</string>
+<string name="share_info">Share Student Info</string>
+<string name="back_to_main">Back to Main Activity</string>
+</resources>
